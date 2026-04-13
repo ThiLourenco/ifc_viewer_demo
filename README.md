@@ -8,10 +8,10 @@ Desenvolvido com foco em performance e usabilidade, o sistema permite carregar e
 
 
 🛠️ Tecnologias utilizadas
-Three.js – renderização 3D
-Web-IFC – parsing e manipulação de arquivos IFC
-Node.js / API REST – backend e gerenciamento de dados
-Banco de dados – persistência de projetos e arquivos
+* Three.js – renderização 3D
+* Web-IFC – parsing e manipulação de arquivos IFC
+* Node.js / API REST – backend e gerenciamento de dados
+* Banco de dados – persistência de projetos e arquivos
 
 🎯 Objetivo
 
