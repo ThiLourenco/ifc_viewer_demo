@@ -1,6 +1,10 @@
 O IFC Viewer é uma aplicação web para visualização, gerenciamento e análise de modelos BIM no formato IFC (Industry Foundation Classes).
 
+<image src="./IFCViewer.png">
+
 Desenvolvido com foco em performance e usabilidade, o sistema permite carregar e visualizar modelos 3D diretamente no navegador, sem a necessidade de softwares especializados instalados localmente.
+
+<image src="./ifc.gif">
 
 
 🛠️ Tecnologias utilizadas
